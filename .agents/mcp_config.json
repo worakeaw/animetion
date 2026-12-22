@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "animetion-rust-3d": {
+      "command": "/Users/worakaew/Desktop/freeee/animetion/target/release/animetion-engine",
+      "args": ["--mcp"],
+      "cwd": "/Users/worakaew/Desktop/freeee/animetion"
+    }
+  }
+}

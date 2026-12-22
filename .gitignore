@@ -1,0 +1,13 @@
+# Rust build artifacts
+/target/
+Cargo.lock
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+
+# Generated renders, videos, trajectories & world caches (regenerated via `cargo run --release`)
+/exports/
+/worlds/
+/assets/meshes/test_*.obj

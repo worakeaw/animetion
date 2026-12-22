@@ -1,0 +1,7 @@
+{
+  "assets": [
+    {"id":"royal_monument","class":"prop","obj_path":"assets/meshes/royal_monument.obj","triangles":56,"bounds_m":[2.20,5.20,2.20]},
+    {"id":"guild_tavern","class":"shop","obj_path":"assets/meshes/guild_tavern.obj","triangles":42,"bounds_m":[8.50,9.50,7.50]},
+    {"id":"merchant_wagon","class":"vehicle","obj_path":"assets/meshes/merchant_wagon.obj","triangles":114,"bounds_m":[2.40,2.30,4.20]}
+  ]
+}
